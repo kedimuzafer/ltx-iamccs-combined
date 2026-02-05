@@ -1,0 +1,2673 @@
+{
+  "4958": {
+    "inputs": {
+      "filename_prefix": "IAMCCS(LTX2_LL_1",
+      "format": "mp4",
+      "codec": "h264",
+      "video": [
+        "5190",
+        0
+      ]
+    },
+    "class_type": "SaveVideo",
+    "_meta": {
+      "title": "Videoyu Kaydet"
+    }
+  },
+  "5173": {
+    "inputs": {
+      "frame_rate": [
+        "11662",
+        0
+      ],
+      "positive": [
+        "5174",
+        0
+      ],
+      "negative": [
+        "5174",
+        0
+      ]
+    },
+    "class_type": "LTXVConditioning",
+    "_meta": {
+      "title": "LTXVKoşullandırma"
+    }
+  },
+  "5174": {
+    "inputs": {
+      "text": [
+        "11669",
+        0
+      ],
+      "clip": [
+        "11683",
+        0
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "Enhanced Prompt (Positive)"
+    }
+  },
+  "5175": {
+    "inputs": {
+      "value": "Cinematic action packed shot. the man says silently: \"We need to run.\" the camera zooms in on his mouth then immediately screams: \"NOW!\". the camera zooms back out, he turns around, and starts running away, the camera tracks his run in hand held style."
+    },
+    "class_type": "PrimitiveStringMultiline",
+    "_meta": {
+      "title": "Positive Prompt"
+    }
+  },
+  "5180": {
+    "inputs": {
+      "image": "z-image_00255_.png"
+    },
+    "class_type": "LoadImage",
+    "_meta": {
+      "title": "Görüntü Yükle"
+    }
+  },
+  "5190": {
+    "inputs": {
+      "fps": [
+        "11661",
+        0
+      ],
+      "images": [
+        "11654",
+        0
+      ],
+      "audio": [
+        "11702",
+        0
+      ]
+    },
+    "class_type": "CreateVideo",
+    "_meta": {
+      "title": "Video Oluştur"
+    }
+  },
+  "5210": {
+    "inputs": {
+      "model_name": "ltx-2-spatial-upscaler-x2-1.0.safetensors"
+    },
+    "class_type": "LatentUpscaleModelLoader",
+    "_meta": {
+      "title": "Latent Büyütme Modelini Yükle"
+    }
+  },
+  "5215": {
+    "inputs": {
+      "UNKNOWN": "LTX-2-dev-Q5_K_S.gguf"
+    },
+    "_meta": {}
+  },
+  "5218": {
+    "inputs": {
+      "UNKNOWN": 0
+    },
+    "_meta": {}
+  },
+  "5219": {
+    "inputs": {
+      "model": [
+        "5215",
+        0
+      ],
+      "lora_stage1": [
+        "5218",
+        0
+      ],
+      "lora_stage2": [
+        "5218",
+        1
+      ],
+      "model_stage2": [
+        "5215",
+        0
+      ]
+    },
+    "_meta": {}
+  },
+  "5220": {
+    "inputs": {
+      "vae_name": "LTX2_video_vae_2_bf16.safetensors",
+      "device": "main_device",
+      "weight_dtype": "bf16"
+    },
+    "class_type": "VAELoaderKJ",
+    "_meta": {
+      "title": "VAELoader KJ"
+    }
+  },
+  "5221": {
+    "inputs": {
+      "vae_name": "LTX2_audio_vae_bf16.safetensors",
+      "device": "main_device",
+      "weight_dtype": "bf16"
+    },
+    "class_type": "VAELoaderKJ",
+    "_meta": {
+      "title": "VAELoader KJ"
+    }
+  },
+  "5222": {
+    "inputs": {
+      "clip_name1": "gemma_3_12B_it_fp8_e4m3fn.safetensors",
+      "clip_name2": "ltx-2-19b-embeddings_connector_dev_bf16.safetensors",
+      "type": "ltxv",
+      "device": "default"
+    },
+    "class_type": "DualCLIPLoader",
+    "_meta": {
+      "title": "İkili CLIP Yükleyici"
+    }
+  },
+  "5225": {
+    "inputs": {
+      "UNKNOWN": "fixed"
+    },
+    "_meta": {}
+  },
+  "5232": {
+    "inputs": {
+      "value": "man runs away from camera. the camera cranes up and show him run into the distance down the street at a busy New York night."
+    },
+    "class_type": "PrimitiveStringMultiline",
+    "_meta": {
+      "title": "Positive Prompt"
+    }
+  },
+  "5233": {
+    "inputs": {
+      "text": [
+        "11670",
+        0
+      ],
+      "clip": [
+        "11684",
+        0
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "Enhanced Prompt (Positive)"
+    }
+  },
+  "5234": {
+    "inputs": {
+      "frame_rate": [
+        "11663",
+        0
+      ],
+      "positive": [
+        "5233",
+        0
+      ],
+      "negative": [
+        "5233",
+        0
+      ]
+    },
+    "class_type": "LTXVConditioning",
+    "_meta": {
+      "title": "LTXVKoşullandırma"
+    }
+  },
+  "5236": {
+    "inputs": {
+      "fps": [
+        "11659",
+        0
+      ],
+      "images": [
+        "11699",
+        0
+      ],
+      "audio": [
+        "11700",
+        0
+      ]
+    },
+    "class_type": "CreateVideo",
+    "_meta": {
+      "title": "Video Oluştur"
+    }
+  },
+  "5237": {
+    "inputs": {
+      "filename_prefix": "IAMCCS(LTX2_LL_2",
+      "format": "mp4",
+      "codec": "h264",
+      "video": [
+        "5236",
+        0
+      ]
+    },
+    "class_type": "SaveVideo",
+    "_meta": {
+      "title": "Videoyu Kaydet"
+    }
+  },
+  "5252": {
+    "inputs": {
+      "direction": "after",
+      "audio1": [
+        "11703",
+        0
+      ],
+      "audio2": [
+        "11701",
+        0
+      ]
+    },
+    "class_type": "AudioConcat",
+    "_meta": {
+      "title": "Ses Birleştir"
+    }
+  },
+  "5254": {
+    "inputs": {
+      "fps": [
+        "11664",
+        0
+      ],
+      "images": [
+        "9016",
+        2
+      ],
+      "audio": [
+        "9008",
+        0
+      ]
+    },
+    "class_type": "CreateVideo",
+    "_meta": {
+      "title": "Video Oluştur"
+    }
+  },
+  "5255": {
+    "inputs": {
+      "filename_prefix": "IAMCCS(LTX2_LL_FULL",
+      "format": "mp4",
+      "codec": "h264",
+      "video": [
+        "5254",
+        0
+      ]
+    },
+    "class_type": "SaveVideo",
+    "_meta": {
+      "title": "Videoyu Kaydet"
+    }
+  },
+  "5258": {
+    "inputs": {
+      "any_01": [
+        "11705",
+        0
+      ],
+      "any_02": [
+        "11707",
+        0
+      ]
+    },
+    "_meta": {
+      "title": "MODEL 1 STAGE"
+    }
+  },
+  "5261": {
+    "inputs": {
+      "any_01": [
+        "11689",
+        0
+      ],
+      "any_02": [
+        "11690",
+        0
+      ]
+    },
+    "_meta": {
+      "title": "VAE AUDIO"
+    }
+  },
+  "5262": {
+    "inputs": {
+      "any_01": [
+        "11692",
+        0
+      ],
+      "any_02": [
+        "11693",
+        0
+      ]
+    },
+    "_meta": {
+      "title": "Any Switch (Model for Stage 1)"
+    }
+  },
+  "5263": {
+    "inputs": {
+      "any_01": [
+        "11691",
+        0
+      ],
+      "any_02": [
+        "11694",
+        0
+      ]
+    },
+    "_meta": {
+      "title": "VAE VIDEO"
+    }
+  },
+  "5264": {
+    "inputs": {
+      "any_01": [
+        "11706",
+        0
+      ],
+      "any_02": [
+        "11708",
+        0
+      ]
+    },
+    "_meta": {
+      "title": "MODEL 2 STAGE"
+    }
+  },
+  "5265": {
+    "inputs": {},
+    "_meta": {}
+  },
+  "9001": {
+    "inputs": {
+      "value": "the camera cranes up and show the whole streets of new york."
+    },
+    "class_type": "PrimitiveStringMultiline",
+    "_meta": {
+      "title": "Positive Prompt (GEN 3)"
+    }
+  },
+  "9002": {
+    "inputs": {
+      "text": [
+        "11686",
+        0
+      ],
+      "clip": [
+        "11685",
+        0
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "Enhanced Prompt (Positive) (GEN 3)"
+    }
+  },
+  "9003": {
+    "inputs": {
+      "frame_rate": [
+        "11665",
+        0
+      ],
+      "positive": [
+        "9002",
+        0
+      ],
+      "negative": [
+        "9002",
+        0
+      ]
+    },
+    "class_type": "LTXVConditioning",
+    "_meta": {
+      "title": "LTXVKoşullandırma"
+    }
+  },
+  "9005": {
+    "inputs": {
+      "fps": [
+        "11660",
+        0
+      ],
+      "images": [
+        "11697",
+        0
+      ],
+      "audio": [
+        "11695",
+        0
+      ]
+    },
+    "class_type": "CreateVideo",
+    "_meta": {
+      "title": "Video Oluştur"
+    }
+  },
+  "9006": {
+    "inputs": {
+      "filename_prefix": "IAMCCS(LTX2_LL_3",
+      "format": "mp4",
+      "codec": "h264",
+      "video": [
+        "9005",
+        0
+      ]
+    },
+    "class_type": "SaveVideo",
+    "_meta": {
+      "title": "Videoyu Kaydet"
+    }
+  },
+  "9008": {
+    "inputs": {
+      "direction": "after",
+      "audio1": [
+        "5252",
+        0
+      ],
+      "audio2": [
+        "11696",
+        0
+      ]
+    },
+    "class_type": "AudioConcat",
+    "_meta": {
+      "title": "Ses Birleştir"
+    }
+  },
+  "9014": {
+    "inputs": {
+      "UNKNOWN": 10,
+      "images": [
+        "5189:5245",
+        0
+      ]
+    },
+    "_meta": {}
+  },
+  "9015": {
+    "inputs": {
+      "UNKNOWN": 1,
+      "source_images": [
+        "11655",
+        0
+      ],
+      "new_images": [
+        "5235:5245",
+        0
+      ]
+    },
+    "_meta": {}
+  },
+  "9016": {
+    "inputs": {
+      "UNKNOWN": 1,
+      "source_images": [
+        "11704",
+        0
+      ],
+      "new_images": [
+        "11698",
+        0
+      ]
+    },
+    "_meta": {}
+  },
+  "9025": {
+    "inputs": {
+      "UNKNOWN": "null",
+      "arg": [
+        "9026",
+        0
+      ]
+    },
+    "_meta": {}
+  },
+  "9026": {
+    "inputs": {
+      "UNKNOWN": ""
+    },
+    "_meta": {}
+  },
+  "9684": {
+    "inputs": {
+      "UNKNOWN": true,
+      "model": [
+        "5219",
+        1
+      ]
+    },
+    "_meta": {}
+  },
+  "9685": {
+    "inputs": {
+      "UNKNOWN": true,
+      "model": [
+        "5219",
+        1
+      ]
+    },
+    "_meta": {}
+  },
+  "10955": {
+    "inputs": {
+      "width": 1332,
+      "height": 720,
+      "batch_size": 1,
+      "color": 0
+    },
+    "class_type": "EmptyImage",
+    "_meta": {
+      "title": "Boş Görüntü"
+    }
+  },
+  "10956": {
+    "inputs": {
+      "UNKNOWN": "fixed"
+    },
+    "_meta": {}
+  },
+  "11622": {
+    "inputs": {
+      "UNKNOWN": "images",
+      "images": [
+        "5189:5245",
+        0
+      ]
+    },
+    "_meta": {
+      "title": "images"
+    }
+  },
+  "11623": {
+    "inputs": {
+      "UNKNOWN": "LATENT_UPSCALE_MODEL",
+      "LATENT_UPSCALE_MODEL": [
+        "5210",
+        0
+      ]
+    },
+    "_meta": {
+      "title": "LATENT_UPSCALE_MODEL"
+    }
+  },
+  "11624": {
+    "inputs": {
+      "UNKNOWN": "fps_float",
+      "fps_float": [
+        "5225",
+        1
+      ]
+    },
+    "_meta": {
+      "title": "fps_float"
+    }
+  },
+  "11625": {
+    "inputs": {
+      "UNKNOWN": "fps_int",
+      "fps_int": [
+        "5225",
+        0
+      ]
+    },
+    "_meta": {
+      "title": "fps_int"
+    }
+  },
+  "11626": {
+    "inputs": {
+      "UNKNOWN": "STRING",
+      "STRING": [
+        "5175",
+        0
+      ]
+    },
+    "_meta": {
+      "title": "STRING"
+    }
+  },
+  "11627": {
+    "inputs": {
+      "UNKNOWN": "STRING_0",
+      "STRING_0": [
+        "5232",
+        0
+      ]
+    },
+    "_meta": {
+      "title": "STRING_0"
+    }
+  },
+  "11628": {
+    "inputs": {
+      "UNKNOWN": "model",
+      "model": [
+        "5258",
+        0
+      ]
+    },
+    "_meta": {
+      "title": "model"
+    }
+  },
+  "11629": {
+    "inputs": {
+      "UNKNOWN": "model_0",
+      "model_0": [
+        "5264",
+        0
+      ]
+    },
+    "_meta": {
+      "title": "model_0"
+    }
+  },
+  "11630": {
+    "inputs": {
+      "UNKNOWN": "vae",
+      "vae": [
+        "5261",
+        0
+      ]
+    },
+    "_meta": {
+      "title": "vae"
+    }
+  },
+  "11631": {
+    "inputs": {
+      "UNKNOWN": "vae_0",
+      "vae_0": [
+        "5263",
+        0
+      ]
+    },
+    "_meta": {
+      "title": "vae_0"
+    }
+  },
+  "11632": {
+    "inputs": {
+      "UNKNOWN": "clip",
+      "clip": [
+        "5262",
+        0
+      ]
+    },
+    "_meta": {
+      "title": "clip"
+    }
+  },
+  "11633": {
+    "inputs": {
+      "UNKNOWN": "STRING_1",
+      "STRING_1": [
+        "9001",
+        0
+      ]
+    },
+    "_meta": {
+      "title": "STRING_1"
+    }
+  },
+  "11634": {
+    "inputs": {
+      "UNKNOWN": "images_0",
+      "images_0": [
+        "9014",
+        0
+      ]
+    },
+    "_meta": {
+      "title": "images_0"
+    }
+  },
+  "11635": {
+    "inputs": {
+      "UNKNOWN": "start_images",
+      "start_images": [
+        "9015",
+        1
+      ]
+    },
+    "_meta": {
+      "title": "start_images"
+    }
+  },
+  "11636": {
+    "inputs": {
+      "UNKNOWN": "Audio VAE"
+    },
+    "_meta": {
+      "title": "Audio VAE"
+    }
+  },
+  "11637": {
+    "inputs": {
+      "UNKNOWN": "VAE",
+      "VAE": [
+        "5221",
+        0
+      ]
+    },
+    "_meta": {
+      "title": "VAE"
+    }
+  },
+  "11638": {
+    "inputs": {
+      "UNKNOWN": "VAE_0"
+    },
+    "_meta": {
+      "title": "VAE_0"
+    }
+  },
+  "11639": {
+    "inputs": {
+      "UNKNOWN": "clip_0"
+    },
+    "_meta": {
+      "title": "clip_0"
+    }
+  },
+  "11640": {
+    "inputs": {
+      "UNKNOWN": "CLIP",
+      "CLIP": [
+        "5222",
+        0
+      ]
+    },
+    "_meta": {
+      "title": "CLIP"
+    }
+  },
+  "11641": {
+    "inputs": {
+      "UNKNOWN": "VAE_1",
+      "VAE_1": [
+        "5220",
+        0
+      ]
+    },
+    "_meta": {
+      "title": "VAE_1"
+    }
+  },
+  "11642": {
+    "inputs": {
+      "UNKNOWN": "audio",
+      "audio": [
+        "9004:5103",
+        0
+      ]
+    },
+    "_meta": {
+      "title": "audio"
+    }
+  },
+  "11643": {
+    "inputs": {
+      "UNKNOWN": "images_1",
+      "images_1": [
+        "9004:5245",
+        0
+      ]
+    },
+    "_meta": {
+      "title": "images_1"
+    }
+  },
+  "11644": {
+    "inputs": {
+      "UNKNOWN": "images_2",
+      "images_2": [
+        "5235:5245",
+        0
+      ]
+    },
+    "_meta": {
+      "title": "images_2"
+    }
+  },
+  "11645": {
+    "inputs": {
+      "UNKNOWN": "audio_0",
+      "audio_0": [
+        "5235:5103",
+        0
+      ]
+    },
+    "_meta": {
+      "title": "audio_0"
+    }
+  },
+  "11646": {
+    "inputs": {
+      "UNKNOWN": "audio_1",
+      "audio_1": [
+        "5189:5103",
+        0
+      ]
+    },
+    "_meta": {
+      "title": "audio_1"
+    }
+  },
+  "11647": {
+    "inputs": {
+      "UNKNOWN": "extended_images",
+      "extended_images": [
+        "9015",
+        2
+      ]
+    },
+    "_meta": {
+      "title": "extended_images"
+    }
+  },
+  "11648": {
+    "inputs": {
+      "UNKNOWN": "MODEL"
+    },
+    "_meta": {
+      "title": "MODEL"
+    }
+  },
+  "11649": {
+    "inputs": {
+      "UNKNOWN": "model_1",
+      "model_1": [
+        "9684",
+        0
+      ]
+    },
+    "_meta": {
+      "title": "model_1"
+    }
+  },
+  "11650": {
+    "inputs": {
+      "UNKNOWN": "model_2",
+      "model_2": [
+        "9685",
+        0
+      ]
+    },
+    "_meta": {
+      "title": "model_2"
+    }
+  },
+  "11651": {
+    "inputs": {
+      "UNKNOWN": "IMAGE",
+      "IMAGE": [
+        "5180",
+        0
+      ]
+    },
+    "_meta": {
+      "title": "IMAGE"
+    }
+  },
+  "11652": {
+    "inputs": {
+      "UNKNOWN": "IMAGE_0",
+      "IMAGE_0": [
+        "10955",
+        0
+      ]
+    },
+    "_meta": {
+      "title": "IMAGE_0"
+    }
+  },
+  "11653": {
+    "inputs": {
+      "UNKNOWN": "length",
+      "length": [
+        "10956",
+        0
+      ]
+    },
+    "_meta": {
+      "title": "length"
+    }
+  },
+  "11654": {
+    "inputs": {
+      "UNKNOWN": "images"
+    },
+    "_meta": {
+      "title": "images"
+    }
+  },
+  "11655": {
+    "inputs": {
+      "UNKNOWN": "images"
+    },
+    "_meta": {
+      "title": "images"
+    }
+  },
+  "11656": {
+    "inputs": {
+      "UNKNOWN": "LATENT_UPSCALE_MODEL"
+    },
+    "_meta": {
+      "title": "LATENT_UPSCALE_MODEL"
+    }
+  },
+  "11657": {
+    "inputs": {
+      "UNKNOWN": "LATENT_UPSCALE_MODEL"
+    },
+    "_meta": {
+      "title": "LATENT_UPSCALE_MODEL"
+    }
+  },
+  "11658": {
+    "inputs": {
+      "UNKNOWN": "LATENT_UPSCALE_MODEL"
+    },
+    "_meta": {
+      "title": "LATENT_UPSCALE_MODEL"
+    }
+  },
+  "11659": {
+    "inputs": {
+      "UNKNOWN": "fps_float"
+    },
+    "_meta": {
+      "title": "fps_float"
+    }
+  },
+  "11660": {
+    "inputs": {
+      "UNKNOWN": "fps_float"
+    },
+    "_meta": {
+      "title": "fps_float"
+    }
+  },
+  "11661": {
+    "inputs": {
+      "UNKNOWN": "fps_float"
+    },
+    "_meta": {
+      "title": "fps_float"
+    }
+  },
+  "11662": {
+    "inputs": {
+      "UNKNOWN": "fps_float"
+    },
+    "_meta": {
+      "title": "fps_float"
+    }
+  },
+  "11663": {
+    "inputs": {
+      "UNKNOWN": "fps_float"
+    },
+    "_meta": {
+      "title": "fps_float"
+    }
+  },
+  "11664": {
+    "inputs": {
+      "UNKNOWN": "fps_float"
+    },
+    "_meta": {
+      "title": "fps_float"
+    }
+  },
+  "11665": {
+    "inputs": {
+      "UNKNOWN": "fps_float"
+    },
+    "_meta": {
+      "title": "fps_float"
+    }
+  },
+  "11666": {
+    "inputs": {
+      "UNKNOWN": "fps_int"
+    },
+    "_meta": {
+      "title": "fps_int"
+    }
+  },
+  "11667": {
+    "inputs": {
+      "UNKNOWN": "fps_int"
+    },
+    "_meta": {
+      "title": "fps_int"
+    }
+  },
+  "11668": {
+    "inputs": {
+      "UNKNOWN": "fps_int"
+    },
+    "_meta": {
+      "title": "fps_int"
+    }
+  },
+  "11669": {
+    "inputs": {
+      "UNKNOWN": "STRING"
+    },
+    "_meta": {
+      "title": "STRING"
+    }
+  },
+  "11670": {
+    "inputs": {
+      "UNKNOWN": "STRING_0"
+    },
+    "_meta": {
+      "title": "STRING_0"
+    }
+  },
+  "11671": {
+    "inputs": {
+      "UNKNOWN": "model"
+    },
+    "_meta": {
+      "title": "model"
+    }
+  },
+  "11672": {
+    "inputs": {
+      "UNKNOWN": "model"
+    },
+    "_meta": {
+      "title": "model"
+    }
+  },
+  "11673": {
+    "inputs": {
+      "UNKNOWN": "model"
+    },
+    "_meta": {
+      "title": "model"
+    }
+  },
+  "11674": {
+    "inputs": {
+      "UNKNOWN": "model_0"
+    },
+    "_meta": {
+      "title": "model_0"
+    }
+  },
+  "11675": {
+    "inputs": {
+      "UNKNOWN": "model_0"
+    },
+    "_meta": {
+      "title": "model_0"
+    }
+  },
+  "11676": {
+    "inputs": {
+      "UNKNOWN": "model_0"
+    },
+    "_meta": {
+      "title": "model_0"
+    }
+  },
+  "11677": {
+    "inputs": {
+      "UNKNOWN": "vae"
+    },
+    "_meta": {
+      "title": "vae"
+    }
+  },
+  "11678": {
+    "inputs": {
+      "UNKNOWN": "vae"
+    },
+    "_meta": {
+      "title": "vae"
+    }
+  },
+  "11679": {
+    "inputs": {
+      "UNKNOWN": "vae"
+    },
+    "_meta": {
+      "title": "vae"
+    }
+  },
+  "11680": {
+    "inputs": {
+      "UNKNOWN": "vae_0"
+    },
+    "_meta": {
+      "title": "vae_0"
+    }
+  },
+  "11681": {
+    "inputs": {
+      "UNKNOWN": "vae_0"
+    },
+    "_meta": {
+      "title": "vae_0"
+    }
+  },
+  "11682": {
+    "inputs": {
+      "UNKNOWN": "vae_0"
+    },
+    "_meta": {
+      "title": "vae_0"
+    }
+  },
+  "11683": {
+    "inputs": {
+      "UNKNOWN": "clip"
+    },
+    "_meta": {
+      "title": "clip"
+    }
+  },
+  "11684": {
+    "inputs": {
+      "UNKNOWN": "clip"
+    },
+    "_meta": {
+      "title": "clip"
+    }
+  },
+  "11685": {
+    "inputs": {
+      "UNKNOWN": "clip"
+    },
+    "_meta": {
+      "title": "clip"
+    }
+  },
+  "11686": {
+    "inputs": {
+      "UNKNOWN": "STRING_1"
+    },
+    "_meta": {
+      "title": "STRING_1"
+    }
+  },
+  "11687": {
+    "inputs": {
+      "UNKNOWN": "images_0"
+    },
+    "_meta": {
+      "title": "images_0"
+    }
+  },
+  "11688": {
+    "inputs": {
+      "UNKNOWN": "start_images"
+    },
+    "_meta": {
+      "title": "start_images"
+    }
+  },
+  "11689": {
+    "inputs": {
+      "UNKNOWN": "Audio VAE"
+    },
+    "_meta": {
+      "title": "Audio VAE"
+    }
+  },
+  "11690": {
+    "inputs": {
+      "UNKNOWN": "VAE"
+    },
+    "_meta": {
+      "title": "VAE"
+    }
+  },
+  "11691": {
+    "inputs": {
+      "UNKNOWN": "VAE_0"
+    },
+    "_meta": {
+      "title": "VAE_0"
+    }
+  },
+  "11692": {
+    "inputs": {
+      "UNKNOWN": "clip_0"
+    },
+    "_meta": {
+      "title": "clip_0"
+    }
+  },
+  "11693": {
+    "inputs": {
+      "UNKNOWN": "CLIP"
+    },
+    "_meta": {
+      "title": "CLIP"
+    }
+  },
+  "11694": {
+    "inputs": {
+      "UNKNOWN": "VAE_1"
+    },
+    "_meta": {
+      "title": "VAE_1"
+    }
+  },
+  "11695": {
+    "inputs": {
+      "UNKNOWN": "audio"
+    },
+    "_meta": {
+      "title": "audio"
+    }
+  },
+  "11696": {
+    "inputs": {
+      "UNKNOWN": "audio"
+    },
+    "_meta": {
+      "title": "audio"
+    }
+  },
+  "11697": {
+    "inputs": {
+      "UNKNOWN": "images_1"
+    },
+    "_meta": {
+      "title": "images_1"
+    }
+  },
+  "11698": {
+    "inputs": {
+      "UNKNOWN": "images_1"
+    },
+    "_meta": {
+      "title": "images_1"
+    }
+  },
+  "11699": {
+    "inputs": {
+      "UNKNOWN": "images_2"
+    },
+    "_meta": {
+      "title": "images_2"
+    }
+  },
+  "11700": {
+    "inputs": {
+      "UNKNOWN": "audio_0"
+    },
+    "_meta": {
+      "title": "audio_0"
+    }
+  },
+  "11701": {
+    "inputs": {
+      "UNKNOWN": "audio_0"
+    },
+    "_meta": {
+      "title": "audio_0"
+    }
+  },
+  "11702": {
+    "inputs": {
+      "UNKNOWN": "audio_1"
+    },
+    "_meta": {
+      "title": "audio_1"
+    }
+  },
+  "11703": {
+    "inputs": {
+      "UNKNOWN": "audio_1"
+    },
+    "_meta": {
+      "title": "audio_1"
+    }
+  },
+  "11704": {
+    "inputs": {
+      "UNKNOWN": "extended_images"
+    },
+    "_meta": {
+      "title": "extended_images"
+    }
+  },
+  "11705": {
+    "inputs": {
+      "UNKNOWN": "MODEL"
+    },
+    "_meta": {
+      "title": "MODEL"
+    }
+  },
+  "11706": {
+    "inputs": {
+      "UNKNOWN": "MODEL"
+    },
+    "_meta": {
+      "title": "MODEL"
+    }
+  },
+  "11707": {
+    "inputs": {
+      "UNKNOWN": "model_1"
+    },
+    "_meta": {
+      "title": "model_1"
+    }
+  },
+  "11708": {
+    "inputs": {
+      "UNKNOWN": "model_2"
+    },
+    "_meta": {
+      "title": "model_2"
+    }
+  },
+  "11709": {
+    "inputs": {
+      "UNKNOWN": "IMAGE"
+    },
+    "_meta": {
+      "title": "IMAGE"
+    }
+  },
+  "11710": {
+    "inputs": {
+      "UNKNOWN": "IMAGE_0"
+    },
+    "_meta": {
+      "title": "IMAGE_0"
+    }
+  },
+  "11711": {
+    "inputs": {
+      "UNKNOWN": "IMAGE_0"
+    },
+    "_meta": {
+      "title": "IMAGE_0"
+    }
+  },
+  "11712": {
+    "inputs": {
+      "UNKNOWN": "IMAGE_0"
+    },
+    "_meta": {
+      "title": "IMAGE_0"
+    }
+  },
+  "11713": {
+    "inputs": {
+      "UNKNOWN": "length"
+    },
+    "_meta": {
+      "title": "length"
+    }
+  },
+  "11714": {
+    "inputs": {
+      "UNKNOWN": "length"
+    },
+    "_meta": {
+      "title": "length"
+    }
+  },
+  "11715": {
+    "inputs": {
+      "UNKNOWN": "length"
+    },
+    "_meta": {
+      "title": "length"
+    }
+  },
+  "5189:5114": {
+    "inputs": {
+      "av_latent": [
+        "5189:5107",
+        1
+      ]
+    },
+    "class_type": "LTXVSeparateAVLatent",
+    "_meta": {
+      "title": "LTXVSeparateAVLatent"
+    }
+  },
+  "5189:5108": {
+    "inputs": {
+      "video_latent": [
+        "5189:5254",
+        0
+      ],
+      "audio_latent": [
+        "5189:5152",
+        0
+      ]
+    },
+    "class_type": "LTXVConcatAVLatent",
+    "_meta": {
+      "title": "LTXVConcatAVLatent"
+    }
+  },
+  "5189:5107": {
+    "inputs": {
+      "noise": [
+        "5189:5111",
+        0
+      ],
+      "guider": [
+        "5189:5110",
+        0
+      ],
+      "sampler": [
+        "5189:5109",
+        0
+      ],
+      "sigmas": [
+        "5189:5232",
+        0
+      ],
+      "latent_image": [
+        "5189:5108",
+        0
+      ]
+    },
+    "class_type": "SamplerCustomAdvanced",
+    "_meta": {
+      "title": "GelişmişÖzelÖrnekleyici"
+    }
+  },
+  "5189:5232": {
+    "inputs": {
+      "sigmas": "1., 0.99375, 0.9875, 0.98125, 0.975, 0.909375, 0.725, 0.421875, 0.0"
+    },
+    "class_type": "ManualSigmas",
+    "_meta": {
+      "title": "Manuel Sigmalar"
+    }
+  },
+  "5189:5109": {
+    "inputs": {
+      "sampler_name": "euler"
+    },
+    "class_type": "KSamplerSelect",
+    "_meta": {
+      "title": "KSamplerSeç"
+    }
+  },
+  "5189:5110": {
+    "inputs": {
+      "cfg": 1,
+      "model": [
+        "11671",
+        0
+      ],
+      "positive": [
+        "5189:5239",
+        0
+      ],
+      "negative": [
+        "5173",
+        1
+      ]
+    },
+    "class_type": "CFGGuider",
+    "_meta": {
+      "title": "CFG Rehberi"
+    }
+  },
+  "5189:5152": {
+    "inputs": {
+      "frames_number": [
+        "11713",
+        0
+      ],
+      "frame_rate": [
+        "11666",
+        0
+      ],
+      "batch_size": 1,
+      "audio_vae": [
+        "11677",
+        0
+      ]
+    },
+    "class_type": "LTXVEmptyLatentAudio",
+    "_meta": {
+      "title": "LTXV Boş Latent Ses"
+    }
+  },
+  "5189:5069": {
+    "inputs": {
+      "image": [
+        "5189:5075",
+        0
+      ]
+    },
+    "class_type": "GetImageSize",
+    "_meta": {
+      "title": "Resim Boyutunu Al"
+    }
+  },
+  "5189:5138": {
+    "inputs": {
+      "width": [
+        "5189:5069",
+        0
+      ],
+      "height": [
+        "5189:5069",
+        1
+      ],
+      "length": [
+        "11713",
+        0
+      ],
+      "batch_size": 1
+    },
+    "class_type": "EmptyLTXVLatentVideo",
+    "_meta": {
+      "title": "BoşLTXVGizliVideo"
+    }
+  },
+  "5189:5244": {
+    "inputs": {
+      "longer_edge": 1536,
+      "images": [
+        "5189:5239",
+        1
+      ]
+    },
+    "class_type": "ResizeImagesByLongerEdge",
+    "_meta": {
+      "title": "Görüntüleri Uzun Kenara Göre Yeniden Boyutlandır"
+    }
+  },
+  "5189:5240": {
+    "inputs": {
+      "img_compression": 33,
+      "image": [
+        "5189:5244",
+        0
+      ]
+    },
+    "class_type": "LTXVPreprocess",
+    "_meta": {
+      "title": "LTXVÖnİşleme"
+    }
+  },
+  "5189:5075": {
+    "inputs": {
+      "upscale_method": "bicubic",
+      "scale_by": 0.5,
+      "image": [
+        "11710",
+        0
+      ]
+    },
+    "class_type": "ImageScaleBy",
+    "_meta": {
+      "title": "Görüntüyü Oranla Büyüt"
+    }
+  },
+  "5189:5254": {
+    "inputs": {
+      "strength": 0.6,
+      "bypass": false,
+      "vae": [
+        "11680",
+        0
+      ],
+      "image": [
+        "5189:5240",
+        0
+      ],
+      "latent": [
+        "5189:5138",
+        0
+      ]
+    },
+    "class_type": "LTXVImgToVideoInplace",
+    "_meta": {
+      "title": "LTXVImgToVideoInplace"
+    }
+  },
+  "5189:5111": {
+    "inputs": {
+      "noise_seed": 43
+    },
+    "class_type": "RandomNoise",
+    "_meta": {
+      "title": "RastgeleGürültü"
+    }
+  },
+  "5189:5239": {
+    "inputs": {
+      "signal": [
+        "5173",
+        0
+      ],
+      "value": [
+        "11709",
+        0
+      ]
+    },
+    "class_type": "ImpactExecutionOrderController",
+    "_meta": {
+      "title": "Execution Order Controller"
+    }
+  },
+  "5189:5251": {
+    "inputs": {
+      "strength": 1,
+      "bypass": false,
+      "vae": [
+        "11680",
+        0
+      ],
+      "image": [
+        "5189:5244",
+        0
+      ],
+      "latent": [
+        "5189:5255",
+        0
+      ]
+    },
+    "class_type": "LTXVImgToVideoInplace",
+    "_meta": {
+      "title": "LTXVImgToVideoInplace"
+    }
+  },
+  "5189:5255": {
+    "inputs": {
+      "samples": [
+        "5189:5114",
+        0
+      ],
+      "upscale_model": [
+        "11656",
+        0
+      ],
+      "vae": [
+        "11680",
+        0
+      ]
+    },
+    "class_type": "LTXVLatentUpsampler",
+    "_meta": {
+      "title": "LTXVLatentUpsampler"
+    }
+  },
+  "5189:5112": {
+    "inputs": {
+      "video_latent": [
+        "5189:5251",
+        0
+      ],
+      "audio_latent": [
+        "5189:5114",
+        1
+      ]
+    },
+    "class_type": "LTXVConcatAVLatent",
+    "_meta": {
+      "title": "LTXVConcatAVLatent"
+    }
+  },
+  "5189:5098": {
+    "inputs": {
+      "cfg": 1,
+      "model": [
+        "11674",
+        0
+      ],
+      "positive": [
+        "5189:5239",
+        0
+      ],
+      "negative": [
+        "5173",
+        1
+      ]
+    },
+    "class_type": "CFGGuider",
+    "_meta": {
+      "title": "CFG Rehberi"
+    }
+  },
+  "5189:5233": {
+    "inputs": {
+      "sigmas": "0.909375, 0.725, 0.421875, 0.0"
+    },
+    "class_type": "ManualSigmas",
+    "_meta": {
+      "title": "Manuel Sigmalar"
+    }
+  },
+  "5189:5099": {
+    "inputs": {
+      "sampler_name": "euler"
+    },
+    "class_type": "KSamplerSelect",
+    "_meta": {
+      "title": "KSamplerSeç"
+    }
+  },
+  "5189:5097": {
+    "inputs": {
+      "noise_seed": 420
+    },
+    "class_type": "RandomNoise",
+    "_meta": {
+      "title": "RastgeleGürültü"
+    }
+  },
+  "5189:5100": {
+    "inputs": {
+      "noise": [
+        "5189:5097",
+        0
+      ],
+      "guider": [
+        "5189:5098",
+        0
+      ],
+      "sampler": [
+        "5189:5099",
+        0
+      ],
+      "sigmas": [
+        "5189:5233",
+        0
+      ],
+      "latent_image": [
+        "5189:5112",
+        0
+      ]
+    },
+    "class_type": "SamplerCustomAdvanced",
+    "_meta": {
+      "title": "GelişmişÖzelÖrnekleyici"
+    }
+  },
+  "5189:5104": {
+    "inputs": {
+      "av_latent": [
+        "5189:5100",
+        1
+      ]
+    },
+    "class_type": "LTXVSeparateAVLatent",
+    "_meta": {
+      "title": "LTXVSeparateAVLatent"
+    }
+  },
+  "5189:5245": {
+    "inputs": {
+      "UNKNOWN": "auto",
+      "vae": [
+        "11680",
+        0
+      ],
+      "latents": [
+        "5189:5104",
+        0
+      ]
+    },
+    "_meta": {}
+  },
+  "5189:5103": {
+    "inputs": {
+      "samples": [
+        "5189:5104",
+        1
+      ],
+      "audio_vae": [
+        "11677",
+        0
+      ]
+    },
+    "class_type": "LTXVAudioVAEDecode",
+    "_meta": {
+      "title": "LTXV Sesli VAE Çöz"
+    }
+  },
+  "5235:5114": {
+    "inputs": {
+      "av_latent": [
+        "5235:5107",
+        1
+      ]
+    },
+    "class_type": "LTXVSeparateAVLatent",
+    "_meta": {
+      "title": "LTXVSeparateAVLatent"
+    }
+  },
+  "5235:5108": {
+    "inputs": {
+      "video_latent": [
+        "5235:5254",
+        0
+      ],
+      "audio_latent": [
+        "5235:5152",
+        0
+      ]
+    },
+    "class_type": "LTXVConcatAVLatent",
+    "_meta": {
+      "title": "LTXVConcatAVLatent"
+    }
+  },
+  "5235:5107": {
+    "inputs": {
+      "noise": [
+        "5235:5111",
+        0
+      ],
+      "guider": [
+        "5235:5110",
+        0
+      ],
+      "sampler": [
+        "5235:5109",
+        0
+      ],
+      "sigmas": [
+        "5235:5232",
+        0
+      ],
+      "latent_image": [
+        "5235:5108",
+        0
+      ]
+    },
+    "class_type": "SamplerCustomAdvanced",
+    "_meta": {
+      "title": "GelişmişÖzelÖrnekleyici"
+    }
+  },
+  "5235:5232": {
+    "inputs": {
+      "sigmas": "1., 0.99375, 0.9875, 0.98125, 0.975, 0.909375, 0.725, 0.421875, 0.0"
+    },
+    "class_type": "ManualSigmas",
+    "_meta": {
+      "title": "Manuel Sigmalar"
+    }
+  },
+  "5235:5109": {
+    "inputs": {
+      "sampler_name": "euler"
+    },
+    "class_type": "KSamplerSelect",
+    "_meta": {
+      "title": "KSamplerSeç"
+    }
+  },
+  "5235:5110": {
+    "inputs": {
+      "cfg": 1,
+      "model": [
+        "11672",
+        0
+      ],
+      "positive": [
+        "5235:5239",
+        0
+      ],
+      "negative": [
+        "5234",
+        1
+      ]
+    },
+    "class_type": "CFGGuider",
+    "_meta": {
+      "title": "CFG Rehberi"
+    }
+  },
+  "5235:5152": {
+    "inputs": {
+      "frames_number": [
+        "11714",
+        0
+      ],
+      "frame_rate": [
+        "11667",
+        0
+      ],
+      "batch_size": 1,
+      "audio_vae": [
+        "11678",
+        0
+      ]
+    },
+    "class_type": "LTXVEmptyLatentAudio",
+    "_meta": {
+      "title": "LTXV Boş Latent Ses"
+    }
+  },
+  "5235:5069": {
+    "inputs": {
+      "image": [
+        "5235:5075",
+        0
+      ]
+    },
+    "class_type": "GetImageSize",
+    "_meta": {
+      "title": "Resim Boyutunu Al"
+    }
+  },
+  "5235:5138": {
+    "inputs": {
+      "width": [
+        "5235:5069",
+        0
+      ],
+      "height": [
+        "5235:5069",
+        1
+      ],
+      "length": [
+        "11714",
+        0
+      ],
+      "batch_size": 1
+    },
+    "class_type": "EmptyLTXVLatentVideo",
+    "_meta": {
+      "title": "BoşLTXVGizliVideo"
+    }
+  },
+  "5235:5244": {
+    "inputs": {
+      "longer_edge": 1536,
+      "images": [
+        "5235:5239",
+        1
+      ]
+    },
+    "class_type": "ResizeImagesByLongerEdge",
+    "_meta": {
+      "title": "Görüntüleri Uzun Kenara Göre Yeniden Boyutlandır"
+    }
+  },
+  "5235:5240": {
+    "inputs": {
+      "img_compression": 33,
+      "image": [
+        "5235:5244",
+        0
+      ]
+    },
+    "class_type": "LTXVPreprocess",
+    "_meta": {
+      "title": "LTXVÖnİşleme"
+    }
+  },
+  "5235:5075": {
+    "inputs": {
+      "upscale_method": "bicubic",
+      "scale_by": 0.5,
+      "image": [
+        "11711",
+        0
+      ]
+    },
+    "class_type": "ImageScaleBy",
+    "_meta": {
+      "title": "Görüntüyü Oranla Büyüt"
+    }
+  },
+  "5235:5254": {
+    "inputs": {
+      "strength": 0.6,
+      "bypass": false,
+      "vae": [
+        "11681",
+        0
+      ],
+      "image": [
+        "5235:5240",
+        0
+      ],
+      "latent": [
+        "5235:5138",
+        0
+      ]
+    },
+    "class_type": "LTXVImgToVideoInplace",
+    "_meta": {
+      "title": "LTXVImgToVideoInplace"
+    }
+  },
+  "5235:5111": {
+    "inputs": {
+      "noise_seed": 43
+    },
+    "class_type": "RandomNoise",
+    "_meta": {
+      "title": "RastgeleGürültü"
+    }
+  },
+  "5235:5239": {
+    "inputs": {
+      "signal": [
+        "5234",
+        0
+      ],
+      "value": [
+        "11687",
+        0
+      ]
+    },
+    "class_type": "ImpactExecutionOrderController",
+    "_meta": {
+      "title": "Execution Order Controller"
+    }
+  },
+  "5235:5251": {
+    "inputs": {
+      "strength": 1,
+      "bypass": false,
+      "vae": [
+        "11681",
+        0
+      ],
+      "image": [
+        "5235:5244",
+        0
+      ],
+      "latent": [
+        "5235:5255",
+        0
+      ]
+    },
+    "class_type": "LTXVImgToVideoInplace",
+    "_meta": {
+      "title": "LTXVImgToVideoInplace"
+    }
+  },
+  "5235:5255": {
+    "inputs": {
+      "samples": [
+        "5235:5114",
+        0
+      ],
+      "upscale_model": [
+        "11657",
+        0
+      ],
+      "vae": [
+        "11681",
+        0
+      ]
+    },
+    "class_type": "LTXVLatentUpsampler",
+    "_meta": {
+      "title": "LTXVLatentUpsampler"
+    }
+  },
+  "5235:5112": {
+    "inputs": {
+      "video_latent": [
+        "5235:5251",
+        0
+      ],
+      "audio_latent": [
+        "5235:5114",
+        1
+      ]
+    },
+    "class_type": "LTXVConcatAVLatent",
+    "_meta": {
+      "title": "LTXVConcatAVLatent"
+    }
+  },
+  "5235:5098": {
+    "inputs": {
+      "cfg": 1,
+      "model": [
+        "11675",
+        0
+      ],
+      "positive": [
+        "5235:5239",
+        0
+      ],
+      "negative": [
+        "5234",
+        1
+      ]
+    },
+    "class_type": "CFGGuider",
+    "_meta": {
+      "title": "CFG Rehberi"
+    }
+  },
+  "5235:5233": {
+    "inputs": {
+      "sigmas": "0.909375, 0.725, 0.421875, 0.0"
+    },
+    "class_type": "ManualSigmas",
+    "_meta": {
+      "title": "Manuel Sigmalar"
+    }
+  },
+  "5235:5099": {
+    "inputs": {
+      "sampler_name": "euler"
+    },
+    "class_type": "KSamplerSelect",
+    "_meta": {
+      "title": "KSamplerSeç"
+    }
+  },
+  "5235:5097": {
+    "inputs": {
+      "noise_seed": 420
+    },
+    "class_type": "RandomNoise",
+    "_meta": {
+      "title": "RastgeleGürültü"
+    }
+  },
+  "5235:5100": {
+    "inputs": {
+      "noise": [
+        "5235:5097",
+        0
+      ],
+      "guider": [
+        "5235:5098",
+        0
+      ],
+      "sampler": [
+        "5235:5099",
+        0
+      ],
+      "sigmas": [
+        "5235:5233",
+        0
+      ],
+      "latent_image": [
+        "5235:5112",
+        0
+      ]
+    },
+    "class_type": "SamplerCustomAdvanced",
+    "_meta": {
+      "title": "GelişmişÖzelÖrnekleyici"
+    }
+  },
+  "5235:5104": {
+    "inputs": {
+      "av_latent": [
+        "5235:5100",
+        1
+      ]
+    },
+    "class_type": "LTXVSeparateAVLatent",
+    "_meta": {
+      "title": "LTXVSeparateAVLatent"
+    }
+  },
+  "5235:5245": {
+    "inputs": {
+      "UNKNOWN": "auto",
+      "vae": [
+        "11681",
+        0
+      ],
+      "latents": [
+        "5235:5104",
+        0
+      ]
+    },
+    "_meta": {}
+  },
+  "5235:5103": {
+    "inputs": {
+      "samples": [
+        "5235:5104",
+        1
+      ],
+      "audio_vae": [
+        "11678",
+        0
+      ]
+    },
+    "class_type": "LTXVAudioVAEDecode",
+    "_meta": {
+      "title": "LTXV Sesli VAE Çöz"
+    }
+  },
+  "9004:5114": {
+    "inputs": {
+      "av_latent": [
+        "9004:5107",
+        1
+      ]
+    },
+    "class_type": "LTXVSeparateAVLatent",
+    "_meta": {
+      "title": "LTXVSeparateAVLatent"
+    }
+  },
+  "9004:5108": {
+    "inputs": {
+      "video_latent": [
+        "9004:5254",
+        0
+      ],
+      "audio_latent": [
+        "9004:5152",
+        0
+      ]
+    },
+    "class_type": "LTXVConcatAVLatent",
+    "_meta": {
+      "title": "LTXVConcatAVLatent"
+    }
+  },
+  "9004:5107": {
+    "inputs": {
+      "noise": [
+        "9004:5111",
+        0
+      ],
+      "guider": [
+        "9004:5110",
+        0
+      ],
+      "sampler": [
+        "9004:5109",
+        0
+      ],
+      "sigmas": [
+        "9004:5232",
+        0
+      ],
+      "latent_image": [
+        "9004:5108",
+        0
+      ]
+    },
+    "class_type": "SamplerCustomAdvanced",
+    "_meta": {
+      "title": "GelişmişÖzelÖrnekleyici"
+    }
+  },
+  "9004:5232": {
+    "inputs": {
+      "sigmas": "1., 0.99375, 0.9875, 0.98125, 0.975, 0.909375, 0.725, 0.421875, 0.0"
+    },
+    "class_type": "ManualSigmas",
+    "_meta": {
+      "title": "Manuel Sigmalar"
+    }
+  },
+  "9004:5109": {
+    "inputs": {
+      "sampler_name": "euler"
+    },
+    "class_type": "KSamplerSelect",
+    "_meta": {
+      "title": "KSamplerSeç"
+    }
+  },
+  "9004:5110": {
+    "inputs": {
+      "cfg": 1,
+      "model": [
+        "11673",
+        0
+      ],
+      "positive": [
+        "9004:5239",
+        0
+      ],
+      "negative": [
+        "9003",
+        1
+      ]
+    },
+    "class_type": "CFGGuider",
+    "_meta": {
+      "title": "CFG Rehberi"
+    }
+  },
+  "9004:5152": {
+    "inputs": {
+      "frames_number": [
+        "11715",
+        0
+      ],
+      "frame_rate": [
+        "11668",
+        0
+      ],
+      "batch_size": 1,
+      "audio_vae": [
+        "11679",
+        0
+      ]
+    },
+    "class_type": "LTXVEmptyLatentAudio",
+    "_meta": {
+      "title": "LTXV Boş Latent Ses"
+    }
+  },
+  "9004:5069": {
+    "inputs": {
+      "image": [
+        "9004:5075",
+        0
+      ]
+    },
+    "class_type": "GetImageSize",
+    "_meta": {
+      "title": "Resim Boyutunu Al"
+    }
+  },
+  "9004:5138": {
+    "inputs": {
+      "width": [
+        "9004:5069",
+        0
+      ],
+      "height": [
+        "9004:5069",
+        1
+      ],
+      "length": [
+        "11715",
+        0
+      ],
+      "batch_size": 1
+    },
+    "class_type": "EmptyLTXVLatentVideo",
+    "_meta": {
+      "title": "BoşLTXVGizliVideo"
+    }
+  },
+  "9004:5244": {
+    "inputs": {
+      "longer_edge": 1536,
+      "images": [
+        "9004:5239",
+        1
+      ]
+    },
+    "class_type": "ResizeImagesByLongerEdge",
+    "_meta": {
+      "title": "Görüntüleri Uzun Kenara Göre Yeniden Boyutlandır"
+    }
+  },
+  "9004:5240": {
+    "inputs": {
+      "img_compression": 33,
+      "image": [
+        "9004:5244",
+        0
+      ]
+    },
+    "class_type": "LTXVPreprocess",
+    "_meta": {
+      "title": "LTXVÖnİşleme"
+    }
+  },
+  "9004:5075": {
+    "inputs": {
+      "upscale_method": "bicubic",
+      "scale_by": 0.5,
+      "image": [
+        "11712",
+        0
+      ]
+    },
+    "class_type": "ImageScaleBy",
+    "_meta": {
+      "title": "Görüntüyü Oranla Büyüt"
+    }
+  },
+  "9004:5254": {
+    "inputs": {
+      "strength": 0.6,
+      "bypass": false,
+      "vae": [
+        "11682",
+        0
+      ],
+      "image": [
+        "9004:5240",
+        0
+      ],
+      "latent": [
+        "9004:5138",
+        0
+      ]
+    },
+    "class_type": "LTXVImgToVideoInplace",
+    "_meta": {
+      "title": "LTXVImgToVideoInplace"
+    }
+  },
+  "9004:5111": {
+    "inputs": {
+      "noise_seed": 43
+    },
+    "class_type": "RandomNoise",
+    "_meta": {
+      "title": "RastgeleGürültü"
+    }
+  },
+  "9004:5239": {
+    "inputs": {
+      "signal": [
+        "9003",
+        0
+      ],
+      "value": [
+        "11688",
+        0
+      ]
+    },
+    "class_type": "ImpactExecutionOrderController",
+    "_meta": {
+      "title": "Execution Order Controller"
+    }
+  },
+  "9004:5251": {
+    "inputs": {
+      "strength": 1,
+      "bypass": false,
+      "vae": [
+        "11682",
+        0
+      ],
+      "image": [
+        "9004:5244",
+        0
+      ],
+      "latent": [
+        "9004:5255",
+        0
+      ]
+    },
+    "class_type": "LTXVImgToVideoInplace",
+    "_meta": {
+      "title": "LTXVImgToVideoInplace"
+    }
+  },
+  "9004:5255": {
+    "inputs": {
+      "samples": [
+        "9004:5114",
+        0
+      ],
+      "upscale_model": [
+        "11658",
+        0
+      ],
+      "vae": [
+        "11682",
+        0
+      ]
+    },
+    "class_type": "LTXVLatentUpsampler",
+    "_meta": {
+      "title": "LTXVLatentUpsampler"
+    }
+  },
+  "9004:5112": {
+    "inputs": {
+      "video_latent": [
+        "9004:5251",
+        0
+      ],
+      "audio_latent": [
+        "9004:5114",
+        1
+      ]
+    },
+    "class_type": "LTXVConcatAVLatent",
+    "_meta": {
+      "title": "LTXVConcatAVLatent"
+    }
+  },
+  "9004:5098": {
+    "inputs": {
+      "cfg": 1,
+      "model": [
+        "11676",
+        0
+      ],
+      "positive": [
+        "9004:5239",
+        0
+      ],
+      "negative": [
+        "9003",
+        1
+      ]
+    },
+    "class_type": "CFGGuider",
+    "_meta": {
+      "title": "CFG Rehberi"
+    }
+  },
+  "9004:5233": {
+    "inputs": {
+      "sigmas": "0.909375, 0.725, 0.421875, 0.0"
+    },
+    "class_type": "ManualSigmas",
+    "_meta": {
+      "title": "Manuel Sigmalar"
+    }
+  },
+  "9004:5099": {
+    "inputs": {
+      "sampler_name": "euler"
+    },
+    "class_type": "KSamplerSelect",
+    "_meta": {
+      "title": "KSamplerSeç"
+    }
+  },
+  "9004:5097": {
+    "inputs": {
+      "noise_seed": 420
+    },
+    "class_type": "RandomNoise",
+    "_meta": {
+      "title": "RastgeleGürültü"
+    }
+  },
+  "9004:5100": {
+    "inputs": {
+      "noise": [
+        "9004:5097",
+        0
+      ],
+      "guider": [
+        "9004:5098",
+        0
+      ],
+      "sampler": [
+        "9004:5099",
+        0
+      ],
+      "sigmas": [
+        "9004:5233",
+        0
+      ],
+      "latent_image": [
+        "9004:5112",
+        0
+      ]
+    },
+    "class_type": "SamplerCustomAdvanced",
+    "_meta": {
+      "title": "GelişmişÖzelÖrnekleyici"
+    }
+  },
+  "9004:5104": {
+    "inputs": {
+      "av_latent": [
+        "9004:5100",
+        1
+      ]
+    },
+    "class_type": "LTXVSeparateAVLatent",
+    "_meta": {
+      "title": "LTXVSeparateAVLatent"
+    }
+  },
+  "9004:5245": {
+    "inputs": {
+      "UNKNOWN": "auto",
+      "vae": [
+        "11682",
+        0
+      ],
+      "latents": [
+        "9004:5104",
+        0
+      ]
+    },
+    "_meta": {}
+  },
+  "9004:5103": {
+    "inputs": {
+      "samples": [
+        "9004:5104",
+        1
+      ],
+      "audio_vae": [
+        "11679",
+        0
+      ]
+    },
+    "class_type": "LTXVAudioVAEDecode",
+    "_meta": {
+      "title": "LTXV Sesli VAE Çöz"
+    }
+  }
+}

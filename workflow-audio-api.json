@@ -1,0 +1,816 @@
+{
+  "153": {
+    "inputs": {
+      "cfg": 1,
+      "model": [
+        "893",
+        0
+      ],
+      "positive": [
+        "164",
+        0
+      ],
+      "negative": [
+        "164",
+        1
+      ]
+    },
+    "class_type": "CFGGuider",
+    "_meta": {
+      "title": "CFG Rehberi"
+    }
+  },
+  "154": {
+    "inputs": {
+      "sampler_name": "lcm"
+    },
+    "class_type": "KSamplerSelect",
+    "_meta": {
+      "title": "KSamplerSeç"
+    }
+  },
+  "162": {
+    "inputs": {
+      "width": [
+        "241",
+        1
+      ],
+      "height": [
+        "241",
+        2
+      ],
+      "length": [
+        "364",
+        0
+      ],
+      "batch_size": 1
+    },
+    "class_type": "EmptyLTXVLatentVideo",
+    "_meta": {
+      "title": "BoşLTXVGizliVideo"
+    }
+  },
+  "164": {
+    "inputs": {
+      "frame_rate": [
+        "382",
+        0
+      ],
+      "positive": [
+        "169",
+        0
+      ],
+      "negative": [
+        "165",
+        0
+      ]
+    },
+    "class_type": "LTXVConditioning",
+    "_meta": {
+      "title": "LTXVKoşullandırma"
+    }
+  },
+  "165": {
+    "inputs": {
+      "text": "blurry, out of focus, overexposed, underexposed, low contrast, washed out colors, excessive noise, grainy texture, poor lighting, flickering, motion blur, distorted proportions, unnatural skin tones, deformed facial features, asymmetrical face, missing facial features, extra limbs, disfigured hands, wrong hand count, artifacts around text, unreadable text on shirt or hat, incorrect lettering on cap (“PNTR”), incorrect t-shirt slogan (“JUST DO IT”), missing microphone, misplaced microphone, inconsistent perspective, camera shake, incorrect depth of field, background too sharp, background clutter, distracting reflections, harsh shadows, inconsistent lighting direction, color banding, cartoonish rendering, 3D CGI look, unrealistic materials, uncanny valley effect, incorrect ethnicity, wrong gender, exaggerated expressions, smiling, laughing, exaggerated sadness, wrong gaze direction, eyes looking at camera, mismatched lip sync, silent or muted audio, distorted voice, robotic voice, echo, background noise, off-sync audio, missing sniff sounds, incorrect dialogue, added dialogue, repetitive speech, jittery movement, awkward pauses, incorrect timing, unnatural transitions, inconsistent framing, tilted camera, missing door or shelves, missing shallow depth of field, flat lighting, inconsistent tone, cinematic oversaturation, stylized filters, or AI artifacts.",
+      "clip": [
+        "893",
+        1
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "CLIP Metin Kodlama (İstem)"
+    }
+  },
+  "166": {
+    "inputs": {
+      "video_latent": [
+        "239",
+        0
+      ],
+      "audio_latent": [
+        "389",
+        0
+      ]
+    },
+    "class_type": "LTXVConcatAVLatent",
+    "_meta": {
+      "title": "LTXVConcatAVLatent"
+    }
+  },
+  "169": {
+    "inputs": {
+      "text": [
+        "293",
+        0
+      ],
+      "clip": [
+        "893",
+        1
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "CLIP Metin Kodlama (İstem)"
+    }
+  },
+  "178": {
+    "inputs": {
+      "noise_seed": [
+        "290",
+        0
+      ]
+    },
+    "class_type": "RandomNoise",
+    "_meta": {
+      "title": "RastgeleGürültü"
+    }
+  },
+  "190": {
+    "inputs": {
+      "frame_rate": 25,
+      "loop_count": 0,
+      "filename_prefix": "IAMCCS/LTX2_AU+IMG2V",
+      "format": "video/h264-mp4",
+      "pix_fmt": "yuv420p",
+      "crf": 19,
+      "save_metadata": true,
+      "trim_to_audio": false,
+      "pingpong": false,
+      "save_output": true,
+      "images": [
+        "234",
+        0
+      ],
+      "audio": [
+        "441",
+        0
+      ]
+    },
+    "class_type": "VHS_VideoCombine",
+    "_meta": {
+      "title": "Video Combine 🎥🅥🅗🅢"
+    }
+  },
+  "234": {
+    "inputs": {
+      "UNKNOWN": "copy",
+      "samples": [
+        "245",
+        0
+      ],
+      "vae": [
+        "893",
+        2
+      ]
+    },
+    "_meta": {}
+  },
+  "238": {
+    "inputs": {
+      "scheduler": "simple",
+      "steps": 8,
+      "denoise": 1,
+      "model": [
+        "893",
+        0
+      ]
+    },
+    "class_type": "BasicScheduler",
+    "_meta": {
+      "title": "Temel Zamanlayıcı"
+    }
+  },
+  "239": {
+    "inputs": {
+      "strength": 0.8,
+      "bypass": false,
+      "vae": [
+        "893",
+        2
+      ],
+      "image": [
+        "269",
+        0
+      ],
+      "latent": [
+        "162",
+        0
+      ]
+    },
+    "class_type": "LTXVImgToVideoInplace",
+    "_meta": {
+      "title": "LTXVImgToVideoInplace"
+    }
+  },
+  "240": {
+    "inputs": {
+      "image": "ComfyUI_00126_.png"
+    },
+    "class_type": "LoadImage",
+    "_meta": {
+      "title": "Görüntü Yükle"
+    }
+  },
+  "241": {
+    "inputs": {
+      "width": 720,
+      "height": 1280,
+      "upscale_method": "lanczos",
+      "keep_proportion": "crop",
+      "pad_color": "0, 0, 0",
+      "crop_position": "top",
+      "divisible_by": 32,
+      "device": "cpu",
+      "image": [
+        "240",
+        0
+      ]
+    },
+    "class_type": "ImageResizeKJv2",
+    "_meta": {
+      "title": "Resize Image v2"
+    }
+  },
+  "243": {
+    "inputs": {
+      "audio": "man voice 1.mp3",
+      "audioUI": "/api/view?filename=man%20voice%201.mp3&type=input&subfolder=&"
+    },
+    "class_type": "LoadAudio",
+    "_meta": {
+      "title": "Ses Yükle"
+    }
+  },
+  "245": {
+    "inputs": {
+      "av_latent": [
+        "474",
+        0
+      ]
+    },
+    "class_type": "LTXVSeparateAVLatent",
+    "_meta": {
+      "title": "LTXVSeparateAVLatent"
+    }
+  },
+  "269": {
+    "inputs": {
+      "img_compression": 33,
+      "image": [
+        "241",
+        0
+      ]
+    },
+    "class_type": "LTXVPreprocess",
+    "_meta": {
+      "title": "LTXVÖnİşleme"
+    }
+  },
+  "275": {
+    "inputs": {
+      "images": [
+        "241",
+        0
+      ]
+    },
+    "class_type": "PreviewImage",
+    "_meta": {
+      "title": "Image after Resize"
+    }
+  },
+  "290": {
+    "inputs": {
+      "UNKNOWN": ""
+    },
+    "_meta": {}
+  },
+  "293": {
+    "inputs": {
+      "UNKNOWN": "video of a goblin talking to the camera"
+    },
+    "_meta": {
+      "title": "Prompt Text Here"
+    }
+  },
+  "301": {
+    "inputs": {
+      "UNKNOWN": "LTX-2-dev-Q4_K_S.gguf"
+    },
+    "_meta": {}
+  },
+  "303": {
+    "inputs": {
+      "clip_name1": "gemma_3_12B_it_fp8_e4m3fn.safetensors",
+      "clip_name2": "ltx-2-19b-embeddings_connector_dev_bf16.safetensors",
+      "type": "ltxv",
+      "device": "default"
+    },
+    "class_type": "DualCLIPLoader",
+    "_meta": {
+      "title": "İkili CLIP Yükleyici"
+    }
+  },
+  "305": {
+    "inputs": {
+      "vae_name": "LTX2_video_vae_2_bf16.safetensors",
+      "device": "main_device",
+      "weight_dtype": "bf16"
+    },
+    "class_type": "VAELoaderKJ",
+    "_meta": {
+      "title": "VAELoader KJ"
+    }
+  },
+  "311": {
+    "inputs": {
+      "vae_name": "LTX2_audio_vae_bf16.safetensors",
+      "device": "main_device",
+      "weight_dtype": "bf16"
+    },
+    "class_type": "VAELoaderKJ",
+    "_meta": {
+      "title": "VAELoader KJ"
+    }
+  },
+  "321": {
+    "inputs": {
+      "UNKNOWN": 0
+    },
+    "_meta": {}
+  },
+  "322": {
+    "inputs": {
+      "model": [
+        "301",
+        0
+      ],
+      "lora": [
+        "321",
+        0
+      ]
+    },
+    "_meta": {}
+  },
+  "347": {
+    "inputs": {
+      "audio": "man voice 2 LONG.mp3",
+      "audioUI": "/api/view?filename=man%20voice%202%20LONG.mp3&type=input&subfolder=&"
+    },
+    "class_type": "LoadAudio",
+    "_meta": {
+      "title": "Ses Yükle"
+    }
+  },
+  "348": {
+    "inputs": {
+      "text": "Hello! I am a goblin <laugh>  a real goblin. <sarcastic>  Are You a real human?",
+      "temperature": 0.8,
+      "top_k": 1000,
+      "top_p": 0.95,
+      "repetition_penalty": 1.2,
+      "seed": 42,
+      "use_cpu": false,
+      "keep_model_loaded": true,
+      "audio_prompt": [
+        "347",
+        0
+      ]
+    },
+    "class_type": "FL_ChatterboxTurboTTS",
+    "_meta": {
+      "title": "FL Chatterbox Turbo TTS"
+    }
+  },
+  "350": {
+    "inputs": {
+      "filename_prefix": "audio/ComfyUI",
+      "quality": "V0",
+      "audioUI": "",
+      "audio": [
+        "348",
+        0
+      ]
+    },
+    "class_type": "SaveAudioMP3",
+    "_meta": {
+      "title": "Ses Kaydet (MP3)"
+    }
+  },
+  "363": {
+    "inputs": {
+      "audio": [
+        "441",
+        0
+      ]
+    },
+    "_meta": {}
+  },
+  "364": {
+    "inputs": {
+      "UNKNOWN": "((a*0.001)*b)",
+      "a": [
+        "363",
+        0
+      ],
+      "b": [
+        "384",
+        0
+      ]
+    },
+    "_meta": {}
+  },
+  "365": {
+    "inputs": {
+      "model": [
+        "377",
+        0
+      ],
+      "audio": [
+        "441",
+        0
+      ]
+    },
+    "_meta": {}
+  },
+  "366": {
+    "inputs": {
+      "start_index": 0,
+      "duration": 20,
+      "audio": [
+        "376",
+        0
+      ]
+    },
+    "class_type": "TrimAudioDuration",
+    "_meta": {
+      "title": "Ses Süresini Kırp"
+    }
+  },
+  "370": {
+    "inputs": {
+      "UNKNOWN": " Hey, how are you? Well, I suppose you already know me, but wait a moment. Are human? I mean, I am not. So I've been thinking about it all day. Believe me.",
+      "text": [
+        "410",
+        0
+      ]
+    },
+    "_meta": {}
+  },
+  "373": {
+    "inputs": {
+      "UNKNOWN": " How are you? I am from metallurgia, Elfica, a fantasy tale from our dear. Welcome to our show. And sit down and listen carefully.",
+      "text": [
+        "407",
+        0
+      ]
+    },
+    "_meta": {}
+  },
+  "374": {
+    "inputs": {
+      "UNKNOWN": true,
+      "ref_audio": [
+        "366",
+        0
+      ],
+      "voice_clone_prompt": [
+        "375",
+        0
+      ],
+      "ref_text": [
+        "373",
+        0
+      ]
+    },
+    "_meta": {}
+  },
+  "375": {
+    "inputs": {
+      "UNKNOWN": true,
+      "input": [
+        "379",
+        0
+      ]
+    },
+    "_meta": {}
+  },
+  "376": {
+    "inputs": {
+      "audio": "EdgarLetfall.mp3",
+      "audioUI": "/api/view?filename=EdgarLetfall.mp3&type=input&subfolder=&"
+    },
+    "class_type": "LoadAudio",
+    "_meta": {
+      "title": "Ses Yükle"
+    }
+  },
+  "377": {
+    "inputs": {
+      "UNKNOWN": "MelBandRoformer_fp32.safetensors"
+    },
+    "_meta": {}
+  },
+  "379": {
+    "inputs": {
+      "UNKNOWN": true,
+      "ref_audio": [
+        "366",
+        0
+      ],
+      "ref_text": [
+        "373",
+        0
+      ]
+    },
+    "_meta": {}
+  },
+  "380": {
+    "inputs": {
+      "audioUI": "",
+      "audio": [
+        "365",
+        0
+      ]
+    },
+    "class_type": "PreviewAudio",
+    "_meta": {
+      "title": "Sesi Önizle"
+    }
+  },
+  "382": {
+    "inputs": {
+      "value": 25
+    },
+    "class_type": "PrimitiveFloat",
+    "_meta": {
+      "title": "Frame Rate"
+    }
+  },
+  "384": {
+    "inputs": {
+      "_float": [
+        "382",
+        0
+      ]
+    },
+    "_meta": {}
+  },
+  "387": {
+    "inputs": {
+      "audio": [
+        "365",
+        0
+      ],
+      "audio_vae": [
+        "452",
+        0
+      ]
+    },
+    "class_type": "LTXVAudioVAEEncode",
+    "_meta": {
+      "title": "LTXV Sesli VAE Kodla"
+    }
+  },
+  "388": {
+    "inputs": {
+      "value": 0,
+      "width": [
+        "241",
+        1
+      ],
+      "height": [
+        "241",
+        2
+      ]
+    },
+    "class_type": "SolidMask",
+    "_meta": {
+      "title": "KatıMaske"
+    }
+  },
+  "389": {
+    "inputs": {
+      "samples": [
+        "387",
+        0
+      ],
+      "mask": [
+        "388",
+        0
+      ]
+    },
+    "class_type": "SetLatentNoiseMask",
+    "_meta": {
+      "title": "Gizli Gürültü Maskesi Ayarla"
+    }
+  },
+  "405": {
+    "inputs": {
+      "UNKNOWN": true
+    },
+    "_meta": {}
+  },
+  "406": {
+    "inputs": {
+      "UNKNOWN": false,
+      "pipeline": [
+        "405",
+        0
+      ],
+      "audio": [
+        "376",
+        0
+      ]
+    },
+    "_meta": {}
+  },
+  "407": {
+    "inputs": {
+      "anything": [
+        "406",
+        0
+      ]
+    },
+    "_meta": {}
+  },
+  "409": {
+    "inputs": {
+      "UNKNOWN": false,
+      "pipeline": [
+        "433",
+        0
+      ],
+      "audio": [
+        "365",
+        0
+      ]
+    },
+    "_meta": {}
+  },
+  "410": {
+    "inputs": {
+      "anything": [
+        "409",
+        0
+      ]
+    },
+    "_meta": {}
+  },
+  "433": {
+    "inputs": {
+      "UNKNOWN": true
+    },
+    "_meta": {}
+  },
+  "441": {
+    "inputs": {
+      "UNKNOWN": "null",
+      "input_01": [
+        "243",
+        0
+      ],
+      "input_03": [
+        "348",
+        0
+      ],
+      "input_05": [
+        "374",
+        0
+      ]
+    },
+    "_meta": {}
+  },
+  "448": {
+    "inputs": {
+      "UNKNOWN": "{\"mute\":false,\"solo\":false}"
+    },
+    "_meta": {}
+  },
+  "450": {
+    "inputs": {
+      "UNKNOWN": "{\"mute\":false,\"solo\":false}"
+    },
+    "_meta": {}
+  },
+  "451": {
+    "inputs": {
+      "UNKNOWN": "null",
+      "input_02": [
+        "322",
+        0
+      ]
+    },
+    "_meta": {}
+  },
+  "452": {
+    "inputs": {
+      "UNKNOWN": "null",
+      "input_02": [
+        "311",
+        0
+      ]
+    },
+    "_meta": {}
+  },
+  "453": {
+    "inputs": {
+      "UNKNOWN": "null",
+      "input_02": [
+        "305",
+        0
+      ]
+    },
+    "_meta": {}
+  },
+  "454": {
+    "inputs": {
+      "UNKNOWN": "null",
+      "input_02": [
+        "303",
+        0
+      ]
+    },
+    "_meta": {}
+  },
+  "456": {
+    "inputs": {
+      "UNKNOWN": "null",
+      "arg": [
+        "457",
+        0
+      ]
+    },
+    "_meta": {}
+  },
+  "457": {
+    "inputs": {
+      "UNKNOWN": "null"
+    },
+    "_meta": {}
+  },
+  "474": {
+    "inputs": {
+      "UNKNOWN": true,
+      "noise": [
+        "178",
+        0
+      ],
+      "guider": [
+        "153",
+        0
+      ],
+      "sampler": [
+        "154",
+        0
+      ],
+      "sigmas": [
+        "238",
+        0
+      ],
+      "latent_image": [
+        "166",
+        0
+      ]
+    },
+    "_meta": {}
+  },
+  "475": {
+    "inputs": {
+      "UNKNOWN": 1024,
+      "model": [
+        "451",
+        0
+      ]
+    },
+    "_meta": {}
+  },
+  "893": {
+    "inputs": {
+      "UNKNOWN": true,
+      "model": [
+        "475",
+        0
+      ],
+      "clip": [
+        "454",
+        0
+      ],
+      "vae": [
+        "453",
+        0
+      ]
+    },
+    "_meta": {}
+  },
+  "974": {
+    "inputs": {
+      "text": [
+        "893",
+        3
+      ]
+    },
+    "_meta": {}
+  }
+}

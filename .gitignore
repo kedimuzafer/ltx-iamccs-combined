@@ -1,0 +1,17 @@
+# Workflow files (too large)
+*.json
+!workflow-long-api.json
+!workflow-audio-api.json
+
+# Test files
+test-request-*.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+
+# OS
+.DS_Store
+Thumbs.db
